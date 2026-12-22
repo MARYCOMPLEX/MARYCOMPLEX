@@ -4,7 +4,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=900&color=1F6FEB&width=780&lines=Full-stack+Developer+focused+on+AI+products;Building+LLM+Agents%2C+RAG+systems+and+SaaS+platforms;Go+%7C+TypeScript+%7C+Python+%7C+Vue+%7C+GIS+Development)
 
-I'm a full-stack developer and graduate student at Chengdu University of Technology, working on AI SaaS products, LLM agent systems, RAG applications and data-driven backend platforms.
+I'm a full-stack developer  working on AI SaaS products, LLM agent systems, RAG applications and data-driven backend platforms.
 
 My recent work focuses on turning AI capabilities into reliable product systems: routing, streaming, permissions, billing, retrieval, observability and frontend workflows.
 
